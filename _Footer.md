@@ -1,1 +1,1 @@
-[IN DEVELOPMENT]
+Welcome to the Sapphire v1.0.6 Wiki! Note that this wiki is currently in development, and that the new version of Sapphire is being developed (1.0.7) and this page will change shortly to correspond to the new language!
