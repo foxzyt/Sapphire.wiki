@@ -8,7 +8,7 @@
 * [1.3 Source vs. Bytecode](Source-vs-Bytecode)
 * [1.4 Configuring the Runtime](Configuring-the-Runtime)
 * [1.5 The Soft Mode Paradigm](The-Soft-Mode-Paradigm)
-* [1.6 Installation & CLI](Installation-and-CLI)
+* [1.6 Runtime Interaction and Binary Distribution](Installation-and-CLI)
 * [1.7 Project Directory Structure](Project-Directory-Structure)
 * [1.8 The Build System](The-Build-System)
 * [1.9 Your First Script](Your-First-Script)
